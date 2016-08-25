@@ -9,3 +9,4 @@
 - Got rid of numerous enclosing `<div>`s that did nothing. In many places in the financial aid section, there would be `<div>`s with an `id` around a `collapsible` but no `CSS` class or triggers to go with it.
 - Content edits to a few of the credits pages
 - Added `target="_blank"` to all web links
+- On `College Comparisons`, reduced the `font-size` of the navbar items because the words were too long and overflowing. Also added `Technical /` to `Trade Schools` so that it would take up three lines like all the others. 
